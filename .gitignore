@@ -1,0 +1,14 @@
+# Build output
+[Aa]ssemblies/
+[Bb]in/
+[Oo]bj/
+[Mm]ake/
+
+# Local settings and IDE state
+.vs/
+*.user
+/Build.props.user
+
+# Local files
+/decompiled/
+*.decompiled.cs

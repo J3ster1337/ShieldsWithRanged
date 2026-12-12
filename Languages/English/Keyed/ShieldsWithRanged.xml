@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SWR_Name>Shields With Ranged</SWR_Name>
+
+  <SWR_SelectBows>Select all bows/crossbows</SWR_SelectBows>
+  <SWR_SelectGrenades>Select all grenades</SWR_SelectGrenades>
+  <SWR_PresetTip>Adds these loaded weapons to your current selection:</SWR_PresetTip>
+
+  <SWR_Search>Search:</SWR_Search>
+
+  <SWR_AvailableHeading>Available weapons ({0})</SWR_AvailableHeading>
+  <SWR_AllowedHeading>Allowed with shield belt ({0})</SWR_AllowedHeading>
+  <SWR_NoMatches>No matching weapons.</SWR_NoMatches>
+
+  <SWR_AddAllTip>Allow every weapon listed on the left.</SWR_AddAllTip>
+  <SWR_RemoveAllTip>Remove every weapon listed on the right.</SWR_RemoveAllTip>
+
+  <SWR_Help>Use &gt; or &lt; to move the selected weapon, &gt;&gt; or &lt;&lt; to move every listed weapon. Search by name, defName, or source mod. No restart required.</SWR_Help>
+</LanguageData>

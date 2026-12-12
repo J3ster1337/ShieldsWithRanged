@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The weapons behind the "Select all bows/crossbows" and "Select all grenades" buttons.
+  They are also allowed by default. Names of weapons that are not loaded are skipped.
+
+  Another mod can add its own weapons with a patch:
+    <Operation Class="PatchOperationAdd">
+      <xpath>Defs/ShieldsWithRanged.WeaponPresetDef[defName="SWR_Bows"]/weaponDefNames</xpath>
+      <value><li>MyMod_Bow</li></value>
+    </Operation>
+-->
+<Defs>
+  <ShieldsWithRanged.WeaponPresetDef>
+    <defName>SWR_Bows</defName>
+    <weaponDefNames>
+      <!-- Core -->
+      <li>Bow_Short</li>
+      <li>Bow_Recurve</li>
+      <li>Bow_Great</li>
+      <!-- Biotech -->
+      <li>Flamebow</li>
+      <!-- Anomaly: crossbow-like launcher -->
+      <li>NerveSpiker</li>
+      <!-- Odyssey -->
+      <li>Bow_Great_Unique</li>
+      <!-- Combat Extended Guns -->
+      <li>CE_Gun_Crossbow</li>
+      <!-- Combat Extended: javelins -->
+      <li>Pila</li>
+    </weaponDefNames>
+  </ShieldsWithRanged.WeaponPresetDef>
+
+  <ShieldsWithRanged.WeaponPresetDef>
+    <defName>SWR_Grenades</defName>
+    <weaponDefNames>
+      <!-- Core -->
+      <li>Weapon_GrenadeFrag</li>
+      <li>Weapon_GrenadeMolotov</li>
+      <li>Weapon_GrenadeEMP</li>
+      <!-- Biotech -->
+      <li>Weapon_GrenadeTox</li>
+      <!-- Combat Extended -->
+      <li>CE_Weapon_GrenadeConcussion</li>
+      <li>CE_Weapon_GrenadeFlashbang</li>
+      <li>CE_Weapon_GrenadeStickBomb</li>
+      <li>CE_Weapon_GrenadeSmoke</li>
+      <li>CE_Weapon_GrenadeFirefoam</li>
+    </weaponDefNames>
+  </ShieldsWithRanged.WeaponPresetDef>
+</Defs>
