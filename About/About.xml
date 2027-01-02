@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Shields With Ranged</name>
   <author>Jester</author>
-  <modVersion>1.0.0</modVersion>
+  <modVersion>1.0.2</modVersion>
   <packageId>jester.shieldswithranged</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>This mod allows you to choose which ranged weapons can be used with the shield belt. Bows, crossbows and grenades from the base game and DLCs are allowed by default. You can change this in the mod settings.</description>
